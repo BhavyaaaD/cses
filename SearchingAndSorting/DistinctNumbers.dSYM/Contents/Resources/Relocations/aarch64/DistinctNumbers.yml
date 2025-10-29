@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/bhavyadawra/learning/cses/SearchingAndSorting/DistinctNumbers'
+relocations:     []
+...
